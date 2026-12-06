@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Study30</string>
+    <string name="prep_window_label">YOUR PREPARATION WINDOW</string>
+    <string name="prep_window_dates">December 7 - January 5</string>
+    <string name="prep_window_sub">2026-2027 • Start on Monday • All times in EAT</string>
+    <string name="nav_today">Today</string>
+    <string name="nav_timer">75m Cycle</string>
+    <string name="nav_plan">Plan</string>
+    <string name="nav_progress">Progress</string>
+    <string name="early_sleep_warning">3:00 AM Early Session Rule: Study at 3:00 AM only if you got 7–9 hours of sleep beforehand.</string>
+    <string name="weekend_recovery_note">Keep Saturday and Sunday evenings free for recovery, family time, and sleep.</string>
+    <string name="spaced_review_hint">Review key ideas after 1, 3, 7, and 14 days.</string>
+    <string name="weekly_review_rule">If a subject scores below 70%, give it more time in the next revision session.</string>
+    <string name="action_start_cycle">Focus 75m</string>
+    <string name="action_mark_done">Done</string>
+    <string name="action_save_review">Save Review</string>
+</resources>

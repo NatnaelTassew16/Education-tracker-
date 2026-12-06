@@ -1,0 +1,6 @@
+{
+  "name": "Study30",
+  "description": "30-day final exam study plan and progress tracker with daily targets, 75-minute cycle timer, weekly timetable, syllabus checklist, and weekly reviews.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
